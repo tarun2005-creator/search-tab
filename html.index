@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Input Form</title>
+</head>
+<body>
+
+    <h2>Enter Your Feedback</h2>
+
+    <!-- Form using Formspree to collect user input -->
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+        <label for="user-input">Your Message:</label><br>
+        <input type="text" id="user-input" name="message" required><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
